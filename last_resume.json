@@ -1,0 +1,61 @@
+{
+  "filename": "sankalp_gupta.pdf",
+  "uploaded_at": "2026-08-20T06:30:17.532240",
+  "role": "",
+  "company": "",
+  "text": "Sankalp Gupta\n# guptasankalp2004@gmail.com (cid:132) +91 9314635933 (cid:240) LinkedIn § GitHub (cid:128) Portfolio\nSummary\nBackend-focusedSoftwareEngineerwithexperiencedesigningandbuildingscalableAPIs,authenticationsystems,\nbackgroundworkers,anddistributedservices. ProficientinNode.js,TypeScript,PostgreSQL,Redis,Docker,and\nLinux, with hands-on experience deploying and maintaining production applications. Passionate about system\ndesign, AI infrastructure, and building reliable, high-performance software.\nEducation\nLNM Institute of Information Technology 2022 – 2026\nB.Tech in Communication and Computer Engineering\nExperience\nKoshpal – Multi-tenant Financial Wellness Platform Website 2 GitHub 2\n◦ Designed and developed a production-grade backend for four user portals (Employee, HR, Coach, and\nAdmin) with JWT authentication, role-based authorization, and modular architecture.\n◦ Built60+RESTAPIsservingauthentication,financialinsights,consultationscheduling,andadministrative\nworkflows for a multi-tenant platform.\n◦ ReducedonboardinglatencybyprocessingbulkemployeeimportsasynchronouslyusingBullMQandRedis.\n◦ DevelopedatransactionsynchronizationpipelinetoprocessbankSMSdatafromAndroiddevices,categorize\ntransactions, and generate financial insights while ensuring reliable data persistence.\n◦ Deployed and maintained the production backend on Linux using Docker, PM2, Nginx, PostgreSQL, and\nRedis, handling SSL, environment configuration, logging, and production debugging.\n◦ Designedrole-basedauthorizationsupportingfourindependentuserportalswhilesharingacommonbackend\narchitecture.\nFull Stack Intern Jul 2024 – Sep 2024\nAtiUttam LOR 2 COI 2\n◦ Built and deployed a trading insights web app with real-time indices and crypto candle updates, enabling\n1000+ concurrent users.\n◦ Implemented authentication, profile management, and watchlists, improving user retention.\n◦ Deployed on Azure with CI/CD and Git, ensuring 99% uptime and secure access.\nProjects\nVideo Hosting Website and Mobile App github 2 link 2\n◦ Builtafull-stackYouTube-inspiredplatformsupportingvideouploads,streaming,authentication,subscrip-\ntions, comments, and cross-platform clients.\n◦ Implemented social interaction modules (likes, dislikes, comments, subscriptions) that boosted user engage-\nment and retention.\n◦ Optimizedvideodeliverypipeline, reducingloadtimeby40%throughRediscachingandAPIratelimiting,\nenhancing scalability and performance.\n◦ Implemented secure JWT authentication, video uploads using Cloudinary, and real-time notifications with\nWebSockets.\nSheher Connect – Reputation-Driven News Platform github 2\n◦ Designed a reputation-driven scoring system for validating news, improving prototype trust levels by 70%.\n◦ Built a decentralized news platform with credibility checks to combat misinformation in citizen journalism.\n◦ Secured 3rd place in the hackathon , competing against 80+teams.\nSkills\n◦ Languages: JavaScript, TypeScript, Python, Java, SQL\n◦ Backend: Node.js, Express.js, NestJS, REST APIs, Prisma, JWT, BullMQ\n◦ Databases & DevOps: PostgreSQL, MongoDB, Redis, Docker, Linux, Git, Nginx, PM2, AWS, Vercel\n◦ Frontend & AI: React, React Native, HTML/CSS, Transformers, NLP, Deep Learning\n",
+  "analysis": {
+    "summary": "Sankalp Gupta is a highly capable, backend-focused Software Engineering student (graduating in 2026) with robust hands-on experience in building scalable APIs, asynchronous processing pipelines, and deploying production-grade applications. With a strong foundation in Node.js, TypeScript, Redis, and Docker, combined with practical internship experience, he demonstrates a maturity in system design and DevOps practices well beyond his academic year.",
+    "strengths": [
+      "Strong backend and database foundation (Node.js, NestJS, PostgreSQL, Redis, Prisma).",
+      "Practical DevOps and deployment experience, including Docker, Nginx, PM2, AWS, Azure, and CI/CD pipelines.",
+      "Experience with asynchronous task queues (BullMQ) and real-time communication (WebSockets).",
+      "Proven track record in competitive environments, securing 3rd place out of 80+ teams in a hackathon.",
+      "Direct experience building multi-tenant architectures and handling real-time financial/trading data."
+    ],
+    "shortcomings": [
+      "Resume text contains severe formatting and spacing issues (e.g., 'Backend-focusedSoftwareEngineer', 'Built60+RESTAPIs'), likely due to PDF generation errors, which will negatively impact ATS parsing.",
+      "AI/ML skills (Transformers, NLP, Deep Learning) are listed in the skills section but not clearly demonstrated or quantified in the projects or experience sections.",
+      "Lacks exposure to statically typed backend languages commonly used in enterprise environments, such as Go (Golang) or Java/Spring Boot (though Java is listed as a language, no projects use it)."
+    ],
+    "recommended_roles": [
+      "Backend Engineer Intern",
+      "Software Engineering Intern (SDE Intern)",
+      "Full Stack Developer Intern",
+      "DevOps / Site Reliability Engineering (SRE) Intern"
+    ],
+    "recommended_companies": [
+      "Razorpay",
+      "Groww",
+      "Zerodha",
+      "Postman",
+      "Cred",
+      "Amazon",
+      "Microsoft"
+    ],
+    "roadmap": {
+      "short_term": [
+        "Fix the resume formatting and spacing issues immediately to ensure it passes Applicant Tracking Systems (ATS).",
+        "Deepen Data Structures and Algorithms (DSA) preparation to excel in upcoming campus and off-campus internship coding rounds.",
+        "Build a small, high-impact project that bridges his AI/ML skills with his backend expertise (e.g., an LLM-powered API agent or a semantic search service using vector databases)."
+      ],
+      "mid_term": [
+        "Secure a high-impact Summer 2025 Software Engineering internship at a product-based company.",
+        "Learn Go (Golang) or Java Spring Boot to diversify backend capabilities beyond the Node.js ecosystem.",
+        "Study advanced system design concepts, focusing on microservices architecture, database sharding, and message brokers like Apache Kafka."
+      ],
+      "long_term": [
+        "Prepare for 2026 full-time placement drives by conducting mock technical and system design interviews.",
+        "Contribute to open-source backend frameworks or developer tools (e.g., NestJS, Prisma, or BullMQ ecosystem).",
+        "Design and deploy a highly distributed system project, such as a custom rate-limiter or a distributed key-value store, to showcase advanced engineering skills."
+      ]
+    },
+    "overall_assessment": "Sankalp possesses excellent technical depth for an undergraduate student. His experience with real-world deployments, multi-tenant architectures, and asynchronous processing makes him highly competitive for backend and full-stack roles. If he resolves his resume's ATS formatting issues and continues to build on his system design and DSA skills, he will be highly marketable to top-tier product companies and high-growth startups.",
+    "recommendations": [
+      "Rebuild the resume using a standard LaTeX or clean Google Docs template to eliminate merged-word formatting errors.",
+      "Quantify the impact of your projects where possible (e.g., 'reduced API latency by X%', 'optimized database queries to handle Y requests/sec').",
+      "Since you have fintech-adjacent experience (Koshpal, AtiUttam), target fintech startups where high-throughput, real-time data processing is highly valued.",
+      "Create a dedicated section or bullet points explaining how you utilized 'Transformers' and 'NLP' to back up your listed AI skills."
+    ]
+  }
+}
