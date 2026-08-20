@@ -11,12 +11,24 @@ load_dotenv()
 app = Flask(__name__)
 CORS(app)  # Enable CORS for all domains
 
-# Initialize Gemini model
-model = ChatGoogleGenerativeAI(
-    model="gemini-3.6-flash",
-    temperature=0,
-    google_api_key=os.getenv('GEMINI_API_KEY'),
-)
+model = None
+
+
+def get_model():
+    global model
+    if model is not None:
+        return model
+
+    api_key = os.getenv('GEMINI_API_KEY')
+    if not api_key:
+        raise RuntimeError('GEMINI_API_KEY is not configured')
+
+    model = ChatGoogleGenerativeAI(
+        model="gemini-3.6-flash",
+        temperature=0,
+        google_api_key=api_key,
+    )
+    return model
 
 @app.route('/', methods=['GET'])
 def main():
@@ -36,7 +48,7 @@ def analyze_resume():
         return jsonify({'error': text}), 400
 
     try:
-        response = analyze_resume_with_model(text, model)
+        response = analyze_resume_with_model(text, get_model())
         return jsonify({'response': response})
     except Exception as error:
         app.logger.exception('Resume analysis failed')
