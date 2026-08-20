@@ -89,6 +89,7 @@ celerybeat-schedule
 
 # dotenv
 .env
+last_resume.json
 
 # virtualenv
 .venv/
