@@ -27,12 +27,16 @@ pip install -r requirements.txt
 ## Running the Server
 
 1. Make sure your virtual environment is activated
-2. Run the server:
+2. Set your Gemini API key:
+```bash
+export GEMINI_API_KEY=your_api_key_here
+```
+3. Run the server:
 ```bash
 python app.py
 ```
 
-The server will start on http://localhost:5000
+The server will start on http://localhost:5050
 
 ## API Endpoints
 
